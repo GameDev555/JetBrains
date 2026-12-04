@@ -131,6 +131,14 @@ crashlytics-build.properties
 /[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db
 /[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db.meta
 
+# Paid / third-party assets
+/Assets/PlayMaker/
+/Assets/PlayMaker.meta
+/Assets/Playmaker Custom Actions/
+/Assets/Playmaker Custom Actions.meta
+/Assets/Plugins/
+/Assets/Plugins.meta
+
 # UI Toolkit auto generated files
 /UIElementsSchema/
 
