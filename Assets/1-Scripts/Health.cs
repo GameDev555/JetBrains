@@ -9,30 +9,39 @@ public class Health : MonoBehaviour
     public AudioClip audioClip;
 
     Collider col;
+    bool isDead;
 
     void Awake() => col = GetComponentInChildren<Collider>();
 
     void Hit()
     {
+        if (isDead) return;
+
         health--;
 
         if (health <= 0)
         {
-            if (audioClip)
-            {
-                Vector3 audioPosition = audioSource ? audioSource.transform.position : transform.position;
-                AudioSource.PlayClipAtPoint(audioClip, audioPosition);
-            }
-
-            if (deathPrefab)
-            {
-                Vector3 pos = col ? col.bounds.center : transform.position;
-                Instantiate(deathPrefab, pos, Quaternion.identity);
-            }
-            Destroy(gameObject);
+            Die();
             return;
         }
 
         if (hitChild) hitChild.SetActive(true);
+    }
+
+    public void Die()
+    {
+        if (isDead) return;
+
+        isDead = true;
+
+        if (audioClip && audioSource) audioSource.PlayOneShot(audioClip);
+
+        if (deathPrefab)
+        {
+            Vector3 pos = col ? col.bounds.center : transform.position;
+            Instantiate(deathPrefab, pos, Quaternion.identity);
+        }
+
+        Destroy(gameObject);
     }
 }

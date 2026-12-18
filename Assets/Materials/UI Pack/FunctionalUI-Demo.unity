@@ -9645,7 +9645,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0.0000073029855, y: 301.33353}
+  m_AnchoredPosition: {x: 0.0000073029855, y: 39304.582}
   m_SizeDelta: {x: 300, y: 300}
   m_Pivot: {x: 0, y: 1}
 --- !u!224 &7312265913908420666
@@ -10924,7 +10924,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 444509327293064676}
   m_HandleRect: {fileID: 3720087983868739629}
   m_Direction: 2
-  m_Value: -130.01527
+  m_Value: -17088.04
   m_Size: 0.99233335
   m_NumberOfSteps: 0
   m_OnValueChanged:
