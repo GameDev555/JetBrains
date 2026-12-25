@@ -9742,7 +9742,6 @@ GameObject:
   - component: {fileID: 6040720329510159666}
   - component: {fileID: 1871882249717049897}
   - component: {fileID: 9189530853314304456}
-  - component: {fileID: 7948268034457389090}
   - component: {fileID: 4892267842786231796}
   m_Layer: 0
   m_Name: ExplosionSpider
@@ -9761,7 +9760,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -3.17175, y: 3.59, z: 2.36698}
-  m_LocalScale: {x: 2, y: 2, z: 2}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 473322975961401726}
@@ -14568,24 +14567,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   OnlyDeactivate: 0
---- !u!114 &7948268034457389090
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2451858070643646237}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 03bb2c49b8436604497c8323fa8ea678, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DebrisSpawner
-  partPrefabs:
-  - {fileID: 2977170886172257172, guid: cb8a20b454c19fa4b8d70746f8d973de, type: 3}
-  - {fileID: 2977170886172257172, guid: e8148756b62e2c64dbfd332df052a339, type: 3}
-  count: 5
-  force: 5
-  lifetime: 4
 --- !u!82 &4892267842786231796
 AudioSource:
   m_ObjectHideFlags: 0

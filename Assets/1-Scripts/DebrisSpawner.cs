@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class DebrisSpawner : MonoBehaviour
@@ -17,6 +18,35 @@ public class DebrisSpawner : MonoBehaviour
             if (rb) rb.AddForce((Random.insideUnitSphere + Vector3.up) * force, ForceMode.Impulse);
             Destroy(part, lifetime);
         }
-        Destroy(gameObject, 0.1f);
+        StartCoroutine(DestroyAfterParticlesFinish());
+    }
+
+    IEnumerator DestroyAfterParticlesFinish()
+    {
+        var particleSystems = GetComponentsInChildren<ParticleSystem>();
+        if (particleSystems.Length == 0)
+        {
+            yield return new WaitForSeconds(0.1f);
+        }
+        else
+        {
+            while (true)
+            {
+                bool anyAlive = false;
+                foreach (var particleSystem in particleSystems)
+                {
+                    if (particleSystem && particleSystem.IsAlive())
+                    {
+                        anyAlive = true;
+                        break;
+                    }
+                }
+
+                if (!anyAlive) break;
+                yield return null;
+            }
+        }
+
+        Destroy(gameObject);
     }
 }

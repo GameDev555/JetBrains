@@ -20,6 +20,7 @@ public class Shoot : MonoBehaviour
 
     bool shooting;
     int bulletsFired;
+    public int BulletsFired => bulletsFired;
     GameObject[] impactEffectPool;
     float[] impactEffectReturnTimes;
     ParticleSystem[][] impactEffectParticles;

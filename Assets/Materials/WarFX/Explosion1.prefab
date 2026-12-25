@@ -14580,9 +14580,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DebrisSpawner
   partPrefabs:
-  - {fileID: 2977170886172257172, guid: cb8a20b454c19fa4b8d70746f8d973de, type: 3}
-  - {fileID: 2977170886172257172, guid: e8148756b62e2c64dbfd332df052a339, type: 3}
-  count: 5
+  - {fileID: 7551625773168986448, guid: c9f5c4cd60075674a9ed40a5216b61e6, type: 3}
+  - {fileID: 4774960989504112183, guid: 990f8b512507c344f82c18ba253e46b9, type: 3}
+  - {fileID: 6944210524730658272, guid: 5c6dfea2a87340e4a8296a51b0b4fb6d, type: 3}
+  - {fileID: 2249924231016474226, guid: 49be60481b7095743bf5b2959b595725, type: 3}
+  count: 4
   force: 5
   lifetime: 4
 --- !u!1 &2503591633073554969

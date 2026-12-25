@@ -9,7 +9,7 @@ public class Boss : MonoBehaviour
     public AudioSource audioSource;
     public AudioClip audioClip;
     public AudioClip hitAudioClip;
-    
+
     public GameObject objectToActivateOnDeath;
     public Vector3[] positions;
     public float movementSpeed = 20f;
@@ -27,8 +27,8 @@ public class Boss : MonoBehaviour
         if (isDead) return;
 
         health--;
-		if (audioSource && hitAudioClip) audioSource.PlayOneShot(hitAudioClip);
-						
+        if (audioSource && hitAudioClip) audioSource.PlayOneShot(hitAudioClip);
+
         if (positions != null && positions.Length > 0)
         {
             if (movementRoutine != null)
@@ -57,7 +57,8 @@ public class Boss : MonoBehaviour
 
         while (transform.position != targetPosition)
         {
-            transform.position = Vector3.MoveTowards(transform.position, targetPosition, movementSpeed * Time.deltaTime);
+            transform.position =
+                Vector3.MoveTowards(transform.position, targetPosition, movementSpeed * Time.deltaTime);
             yield return null;
         }
 
@@ -69,6 +70,7 @@ public class Boss : MonoBehaviour
         if (isDead) return;
 
         isDead = true;
+        LevelRunTracker.Instance?.CompleteRun();
 
         if (audioClip && audioSource) audioSource.PlayOneShot(audioClip);
 

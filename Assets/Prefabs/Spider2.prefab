@@ -512,10 +512,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b663464f779f97941b3069752218543c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Spider
-  health: 9
+  health: 5
   hitChild: {fileID: 8165654040997367861}
   deathPrefab: {fileID: 2451858070643646237, guid: f5625f2e314ffb9418937ac533b6d969, type: 3}
-  moveSpeed: 12
+  moveSpeed: 15
   moveTowardsPosition: {x: -1633, y: 0, z: -41}
   jumpToPosition: {x: -1624, y: 0, z: -41}
   jumpHeight: 3
@@ -1317,7 +1317,7 @@ SkinnedMeshRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8314649177054547931}
   m_Enabled: 1
-  m_CastShadows: 1
+  m_CastShadows: 0
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
   m_StaticShadowCaster: 0

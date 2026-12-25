@@ -19672,6 +19672,7 @@ GameObject:
   - component: {fileID: 8302458316684564091}
   - component: {fileID: 3238905316610880155}
   - component: {fileID: 2895989370483318478}
+  - component: {fileID: 6130799881504175322}
   m_Layer: 0
   m_Name: Explosive2
   m_TagString: Untagged
@@ -24486,6 +24487,26 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   OnlyDeactivate: 0
+--- !u!114 &6130799881504175322
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7228435202705201895}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03bb2c49b8436604497c8323fa8ea678, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DebrisSpawner
+  partPrefabs:
+  - {fileID: 7551625773168986448, guid: c9f5c4cd60075674a9ed40a5216b61e6, type: 3}
+  - {fileID: 4774960989504112183, guid: 990f8b512507c344f82c18ba253e46b9, type: 3}
+  - {fileID: 6944210524730658272, guid: 5c6dfea2a87340e4a8296a51b0b4fb6d, type: 3}
+  - {fileID: 2249924231016474226, guid: 49be60481b7095743bf5b2959b595725, type: 3}
+  count: 4
+  force: 5
+  lifetime: 4
 --- !u!1 &8943952876024550203
 GameObject:
   m_ObjectHideFlags: 0

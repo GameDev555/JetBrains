@@ -27,6 +27,7 @@ public class PlayerHitHandler : MonoBehaviour
     private Coroutine cameraShakeRoutine;
 
     private int MaxHits => healthBars == null ? 0 : healthBars.Length;
+    public int RemainingHealth => Mathf.Max(0, MaxHits - hitsTaken);
 
     private void Awake()
     {

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 82209a5ae1ef7f44ca6ee72888c697d0
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 328076
+  packageName: TND Post Processing Stack V2
+  packageVersion: 3.6.11
+  assetPath: Packages/com.tnd.upscaling/Resources/TND_AlphaUpscale.shader
+  uploadId: 1098668
