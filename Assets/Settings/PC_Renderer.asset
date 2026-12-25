@@ -15,6 +15,10 @@ MonoBehaviour:
   m_Active: 1
   copyDepthShader: {fileID: 4800000, guid: d6dae50ee9e1bfa4db75f19f99355220, type: 3}
   upsampleDepthShader: {fileID: 4800000, guid: 86bc2e466cc29b441b4faa16c36fa166, type: 3}
+  _renderPipelineAsset: {fileID: 11400000, guid: 4b83569d67af61e458304325a23e5dfd, type: 2}
+  _usingRenderGraph: 1
+  _copyDepthMaterial: {fileID: 0}
+  _upsampleDepthMaterial: {fileID: 0}
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -41,7 +45,7 @@ MonoBehaviour:
     probeVolumeBlendStatesCS: {fileID: 7200000, guid: b9a23f869c4fd45f19c5ada54dd82176, type: 3}
   m_RendererFeatures:
   - {fileID: 7833122117494664109}
-  - {fileID: -7563206400042750040}
+  - {fileID: 0}
   m_RendererFeatureMap: ad6b866f10d7b46ca8af7dcad9170a97
   m_UseNativeRenderPass: 1
   xrSystemData: {fileID: 0}
